@@ -1,0 +1,13 @@
+data/
+.env
+*.exe
+.tools/
+go*.zip
+.local-token
+.local-server.pid
+.local-tunnel.pid
+.local-public-url
+.local-demo-url
+tunnel-*.log
+
+eval-data/
